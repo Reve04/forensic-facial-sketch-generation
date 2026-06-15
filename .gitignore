@@ -1,0 +1,14 @@
+# Virtual Environments
+sd_env/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Temporary Project Files
+temp_search.jpg
+
+# Optional: Uncomment the line below if your face_db folder is larger than 100MB
+# face_db/
